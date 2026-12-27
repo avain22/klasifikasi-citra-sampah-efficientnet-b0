@@ -1,0 +1,83 @@
+{
+  "audit": {
+    "total_scanned": 20267,
+    "kaggle_raw_count": 15515,
+    "realwaste_raw_count": 4752,
+    "corrupted_files": 0,
+    "png_paletted_jpg_ext": 34,
+    "kaggle_short_side_lt_224_pct": 33.79,
+    "kaggle_min_short_side": 51,
+    "shortcut_rf": {
+      "accuracy": 47.57,
+      "clothes_f1": 0.931
+    }
+  },
+  "md5": {
+    "exact_duplicate_groups": 18,
+    "conflicting_label_groups": 3,
+    "removed_by_md5": 22
+  },
+  "phash_near_duplicate_groups": 162,
+  "final_total": 14213,
+  "splits": {
+    "train": 9948,
+    "val": 1421,
+    "test": 2844
+  },
+  "composition": {
+    "baterai": {
+      "bin": "B3",
+      "kaggle": 945,
+      "realwaste": 0,
+      "total": 945
+    },
+    "kaca": {
+      "bin": "anorganik",
+      "kaggle": 1580,
+      "realwaste": 420,
+      "total": 2000
+    },
+    "kardus": {
+      "bin": "anorganik",
+      "kaggle": 891,
+      "realwaste": 461,
+      "total": 1352
+    },
+    "kertas": {
+      "bin": "anorganik",
+      "kaggle": 1050,
+      "realwaste": 500,
+      "total": 1550
+    },
+    "logam": {
+      "bin": "anorganik",
+      "kaggle": 768,
+      "realwaste": 790,
+      "total": 1558
+    },
+    "organik": {
+      "bin": "organik",
+      "kaggle": 985,
+      "realwaste": 847,
+      "total": 1832
+    },
+    "plastik": {
+      "bin": "anorganik",
+      "kaggle": 863,
+      "realwaste": 921,
+      "total": 1784
+    },
+    "residu": {
+      "bin": "residu",
+      "kaggle": 697,
+      "realwaste": 495,
+      "total": 1192
+    },
+    "tekstil": {
+      "bin": "anorganik",
+      "kaggle": 1682,
+      "realwaste": 318,
+      "total": 2000
+    }
+  }
+}

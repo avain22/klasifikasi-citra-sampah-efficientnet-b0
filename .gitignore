@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+ml/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build outputs & generated WASM runtime assets
+dist/
+build/
+public/ort/
+*.tsbuildinfo
+
+# Datasets & large local training artifacts (reproducible via ml/ scripts)
+.cache/
+ml/outputs/*.pth
+ml/outputs/*.pt
+ml/outputs/manifest_*.csv
+ml/corrections/
+
+# Env & editor
+.env
+.env.local
+.DS_Store
+*.log
