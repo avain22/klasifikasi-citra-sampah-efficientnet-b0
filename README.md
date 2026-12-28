@@ -153,7 +153,7 @@ ml/.venv/Scripts/python.exe ml/gradio_app.py
 ```bibtex
 @inproceedings{wiguna2026klasifikasi,
   title        = {Klasifikasi Citra Sampah untuk Pemilahan Organik, Anorganik, B3, dan Residu Menggunakan Transfer Learning EfficientNet-B0 pada Gabungan Dataset Kaggle dan RealWaste},
-  author       = {Wiguna, Luthfi Ra'is and Persada, I Gede Ananda Bela and Layana, Affan Mangi and Habibie, Fauzan Yusuf and Bellammy, Aninda Marethaningtyas Cessary Putri and Alfikri, Tsara Naila and Situmorang, Farel Adsenov},
+  author       = {Luthfi Ra'is Wiguna and I Gede Ananda Bela Persada and Affan Mangi Layana and Fauzan Yusuf Habibie and Aninda Marethaningtyas Cessary Putri Bellammy and Tsara Naila Alfikri and Farel Adsenov Situmorang},
   booktitle    = {Mini Paper Tugas Besar FORTRAN 2026 (TOP 1 Winner — Kelompok 14, DSIS)},
   organization = {Fakultas Informatika, Universitas Telkom},
   year         = {2026},
